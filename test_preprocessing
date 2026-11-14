@@ -1,0 +1,43 @@
+import os
+import cv2
+import numpy as np
+
+# Gọi lại hàm tiền xử lý và cấu hình từ file data_preprocess.py
+from data_preprocessing import preprocess_image, DATASET_DIR, CLASSES
+
+def show_before_after(image_path):
+    raw = cv2.imread(image_path)
+    if raw is None:
+        print(f"[Lỗi] Không đọc được ảnh tại: {image_path}")
+        return
+
+    # 1. Chạy tiền xử lý (Resize 64x64 + CLAHE + Sharpening)
+    sharp_bgr, gray, hsv = preprocess_image(raw)
+
+    # 2. Chuẩn bị ảnh gốc 64x64 để đặt cạnh so sánh
+    raw_64 = cv2.resize(raw, (64, 64))
+
+    # Ghép ngang: Trái (Ảnh gốc) | Phải (Ảnh màu sau tiền xử lý) | Ngoài cùng (Ảnh xám)
+    gray_3ch = cv2.cvtColor(gray, cv2.COLOR_GRAY2BGR)
+    combined = np.hstack([raw_64, sharp_bgr, gray_3ch])
+
+    # 3. Phóng to lên 4 lần (768 x 256) bằng INTER_NEAREST để soi rõ từng pixel trên màn hình
+    display_img = cv2.resize(combined, (768, 256), interpolation=cv2.INTER_NEAREST)
+
+    # 4. Hiển thị cửa sổ OpenCV
+    window_title = "Trai: Anh goc | Giua: Sau CLAHE + Sharpening | Phai: Anh xam"
+    cv2.imshow(window_title, display_img)
+    
+    print("Đang hiển thị ảnh... Nhấn phím BẤT KỲ trên bàn phím (vào cửa sổ ảnh) để đóng.")
+    cv2.waitKey(0)
+    cv2.destroyAllWindows()
+
+if __name__ == "__main__":
+    # Tự động lấy ảnh đầu tiên trong lớp 'Cam' (hoặc bạn có thể thay bằng đường dẫn ảnh bất kỳ)
+    sample_folder = os.path.join(DATASET_DIR, "train", CLASSES[0])
+    sample_files = [f for f in os.listdir(sample_folder) if f.lower().endswith(('.jpg', '.jpeg', '.png'))]
+    
+    if sample_files:
+        first_image_path = os.path.join(sample_folder, sample_files[0])
+        print(f"Đang kiểm tra ảnh: {first_image_path}")
+        show_before_after(first_image_path)
