@@ -1,0 +1,10 @@
+path: D:\pristen\UIT\hk1 - 2026 - 2027\cs231\do an cuoi ki\do an cuoi ki\yolo_dataset
+train: images/train
+val: images/val
+
+names:
+  0: P
+  1: W
+  2: R
+  3: S
+  4: I

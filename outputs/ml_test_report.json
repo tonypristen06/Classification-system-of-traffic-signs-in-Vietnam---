@@ -1,0 +1,67 @@
+{
+    "model_name": "Multimodal_RBF_SVM",
+    "hyperparams": {
+        "pca_var": 0.99,
+        "C": 5.0,
+        "gamma": "auto",
+        "n_components": 1068,
+        "val_acc": 0.9878,
+        "val_macro_f1": 0.9608,
+        "time_sec": 243.79
+    },
+    "feature_dim": 1105,
+    "train_time_sec": 1436.44,
+    "inference_ms_per_img": 9.4857,
+    "val_accuracy": 0.9875,
+    "val_macro_f1": 0.9608,
+    "test_accuracy": 0.9956,
+    "test_macro_precision": 0.996,
+    "test_macro_recall": 0.9848,
+    "test_macro_f1": 0.9903,
+    "test_weighted_f1": 0.9956,
+    "per_class_report": {
+        "P": {
+            "precision": 0.9960822722820764,
+            "recall": 0.9990176817288802,
+            "f1-score": 0.9975478175576263,
+            "support": 1018.0
+        },
+        "W": {
+            "precision": 0.9959785522788204,
+            "recall": 0.9946452476572959,
+            "f1-score": 0.9953114534494307,
+            "support": 747.0
+        },
+        "R": {
+            "precision": 0.9878048780487805,
+            "recall": 0.9938650306748467,
+            "f1-score": 0.9908256880733946,
+            "support": 163.0
+        },
+        "I": {
+            "precision": 1.0,
+            "recall": 0.9879518072289156,
+            "f1-score": 0.9939393939393939,
+            "support": 83.0
+        },
+        "S": {
+            "precision": 1.0,
+            "recall": 0.9487179487179487,
+            "f1-score": 0.9736842105263158,
+            "support": 39.0
+        },
+        "accuracy": 0.995609756097561,
+        "macro avg": {
+            "precision": 0.9959731405219354,
+            "recall": 0.9848395432015774,
+            "f1-score": 0.9902617127092324,
+            "support": 2050.0
+        },
+        "weighted avg": {
+            "precision": 0.995619476515797,
+            "recall": 0.995609756097561,
+            "f1-score": 0.9955983292994378,
+            "support": 2050.0
+        }
+    }
+}

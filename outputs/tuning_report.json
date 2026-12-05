@@ -1,0 +1,294 @@
+{
+    "Multimodal_RBF_SVM": [
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 1.0,
+            "gamma": "scale",
+            "val_acc": 0.9861,
+            "val_macro_f1": 0.9557,
+            "time_sec": 151.7
+        },
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 1.0,
+            "gamma": "auto",
+            "val_acc": 0.983,
+            "val_macro_f1": 0.9471,
+            "time_sec": 396.63
+        },
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 5.0,
+            "gamma": "scale",
+            "val_acc": 0.9881,
+            "val_macro_f1": 0.9566,
+            "time_sec": 114.24
+        },
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 5.0,
+            "gamma": "auto",
+            "val_acc": 0.9805,
+            "val_macro_f1": 0.9444,
+            "time_sec": 370.43
+        },
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 10.0,
+            "gamma": "scale",
+            "val_acc": 0.9881,
+            "val_macro_f1": 0.9566,
+            "time_sec": 108.62
+        },
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 10.0,
+            "gamma": "auto",
+            "val_acc": 0.9805,
+            "val_macro_f1": 0.9444,
+            "time_sec": 290.27
+        },
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 20.0,
+            "gamma": "scale",
+            "val_acc": 0.9881,
+            "val_macro_f1": 0.9566,
+            "time_sec": 102.57
+        },
+        {
+            "pca_var": 0.95,
+            "n_components": 709,
+            "C": 20.0,
+            "gamma": "auto",
+            "val_acc": 0.9805,
+            "val_macro_f1": 0.9444,
+            "time_sec": 261.61
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 1.0,
+            "gamma": "scale",
+            "val_acc": 0.9861,
+            "val_macro_f1": 0.9553,
+            "time_sec": 135.41
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 1.0,
+            "gamma": "auto",
+            "val_acc": 0.9856,
+            "val_macro_f1": 0.9591,
+            "time_sec": 242.33
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 5.0,
+            "gamma": "scale",
+            "val_acc": 0.9881,
+            "val_macro_f1": 0.9566,
+            "time_sec": 131.89
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 5.0,
+            "gamma": "auto",
+            "val_acc": 0.9878,
+            "val_macro_f1": 0.9608,
+            "time_sec": 243.79
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 10.0,
+            "gamma": "scale",
+            "val_acc": 0.9881,
+            "val_macro_f1": 0.9566,
+            "time_sec": 130.57
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 10.0,
+            "gamma": "auto",
+            "val_acc": 0.9878,
+            "val_macro_f1": 0.9608,
+            "time_sec": 263.12
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 20.0,
+            "gamma": "scale",
+            "val_acc": 0.9881,
+            "val_macro_f1": 0.9566,
+            "time_sec": 124.42
+        },
+        {
+            "pca_var": 0.99,
+            "n_components": 1068,
+            "C": 20.0,
+            "gamma": "auto",
+            "val_acc": 0.9878,
+            "val_macro_f1": 0.9608,
+            "time_sec": 245.8
+        }
+    ],
+    "Enhanced_LeNet5": [
+        {
+            "lr": 0.001,
+            "dropout": 0.3,
+            "batch_size": 64,
+            "val_acc": 0.9875,
+            "val_macro_f1": 0.958,
+            "time_sec": 282.58
+        },
+        {
+            "lr": 0.001,
+            "dropout": 0.3,
+            "batch_size": 128,
+            "val_acc": 0.9878,
+            "val_macro_f1": 0.96,
+            "time_sec": 275.74
+        },
+        {
+            "lr": 0.001,
+            "dropout": 0.3,
+            "batch_size": 256,
+            "val_acc": 0.9875,
+            "val_macro_f1": 0.9611,
+            "time_sec": 278.35
+        },
+        {
+            "lr": 0.001,
+            "dropout": 0.5,
+            "batch_size": 64,
+            "val_acc": 0.987,
+            "val_macro_f1": 0.9584,
+            "time_sec": 302.16
+        },
+        {
+            "lr": 0.001,
+            "dropout": 0.5,
+            "batch_size": 128,
+            "val_acc": 0.9858,
+            "val_macro_f1": 0.9565,
+            "time_sec": 302.21
+        },
+        {
+            "lr": 0.001,
+            "dropout": 0.5,
+            "batch_size": 256,
+            "val_acc": 0.9861,
+            "val_macro_f1": 0.9595,
+            "time_sec": 283.84
+        },
+        {
+            "lr": 0.0005,
+            "dropout": 0.3,
+            "batch_size": 64,
+            "val_acc": 0.987,
+            "val_macro_f1": 0.9583,
+            "time_sec": 307.51
+        },
+        {
+            "lr": 0.0005,
+            "dropout": 0.3,
+            "batch_size": 128,
+            "val_acc": 0.9856,
+            "val_macro_f1": 0.9544,
+            "time_sec": 288.36
+        },
+        {
+            "lr": 0.0005,
+            "dropout": 0.3,
+            "batch_size": 256,
+            "val_acc": 0.9867,
+            "val_macro_f1": 0.9605,
+            "time_sec": 285.72
+        },
+        {
+            "lr": 0.0005,
+            "dropout": 0.5,
+            "batch_size": 64,
+            "val_acc": 0.9875,
+            "val_macro_f1": 0.9632,
+            "time_sec": 307.06
+        },
+        {
+            "lr": 0.0005,
+            "dropout": 0.5,
+            "batch_size": 128,
+            "val_acc": 0.9861,
+            "val_macro_f1": 0.9587,
+            "time_sec": 290.91
+        },
+        {
+            "lr": 0.0005,
+            "dropout": 0.5,
+            "batch_size": 256,
+            "val_acc": 0.9861,
+            "val_macro_f1": 0.9588,
+            "time_sec": 302.33
+        },
+        {
+            "lr": 0.0001,
+            "dropout": 0.3,
+            "batch_size": 64,
+            "val_acc": 0.9853,
+            "val_macro_f1": 0.9517,
+            "time_sec": 308.73
+        },
+        {
+            "lr": 0.0001,
+            "dropout": 0.3,
+            "batch_size": 128,
+            "val_acc": 0.9824,
+            "val_macro_f1": 0.9503,
+            "time_sec": 292.64
+        },
+        {
+            "lr": 0.0001,
+            "dropout": 0.3,
+            "batch_size": 256,
+            "val_acc": 0.9813,
+            "val_macro_f1": 0.9426,
+            "time_sec": 286.35
+        },
+        {
+            "lr": 0.0001,
+            "dropout": 0.5,
+            "batch_size": 64,
+            "val_acc": 0.9816,
+            "val_macro_f1": 0.9377,
+            "time_sec": 307.58
+        },
+        {
+            "lr": 0.0001,
+            "dropout": 0.5,
+            "batch_size": 128,
+            "val_acc": 0.9822,
+            "val_macro_f1": 0.9436,
+            "time_sec": 292.02
+        },
+        {
+            "lr": 0.0001,
+            "dropout": 0.5,
+            "batch_size": 256,
+            "val_acc": 0.9799,
+            "val_macro_f1": 0.9357,
+            "time_sec": 286.83
+        }
+    ]
+}

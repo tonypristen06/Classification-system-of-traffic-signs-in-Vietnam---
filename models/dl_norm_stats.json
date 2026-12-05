@@ -1,0 +1,6 @@
+{
+    "preprocessing": "Grayscale + CLAHE + Z-score",
+    "in_channels": 1,
+    "mean": 0.481563001871109,
+    "std": 0.24204473197460175
+}

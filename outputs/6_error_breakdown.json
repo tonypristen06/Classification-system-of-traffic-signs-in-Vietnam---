@@ -1,0 +1,31 @@
+{
+    "total_test_samples": 2050,
+    "ml_total_errors": 11,
+    "dl_total_errors": 5,
+    "both_models_wrong": 0,
+    "only_ml_wrong_dl_correct": 11,
+    "only_dl_wrong_ml_correct": 5,
+    "indices": {
+        "both_wrong": [],
+        "only_ml_wrong": [
+            274,
+            945,
+            1321,
+            1600,
+            1738,
+            1751,
+            1765,
+            2008,
+            2029,
+            2034,
+            2043
+        ],
+        "only_dl_wrong": [
+            1008,
+            1099,
+            1951,
+            1983,
+            2021
+        ]
+    }
+}

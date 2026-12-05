@@ -1,0 +1,19 @@
+{
+    "Multimodal_RBF_SVM": {
+        "pca_var": 0.99,
+        "n_components": 1068,
+        "C": 5.0,
+        "gamma": "auto",
+        "val_acc": 0.9878,
+        "val_macro_f1": 0.9608,
+        "time_sec": 243.79
+    },
+    "Enhanced_LeNet5": {
+        "lr": 0.0005,
+        "dropout": 0.5,
+        "batch_size": 64,
+        "val_acc": 0.9875,
+        "val_macro_f1": 0.9632,
+        "time_sec": 307.06
+    }
+}

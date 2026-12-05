@@ -1,0 +1,5 @@
+﻿Cấu hình đặc trưng (ML),Số chiều,Test Accuracy (%),Macro F1-Score (%),Tốc độ suy luận (ms/ảnh)
+1. Chỉ đặc trưng Hình dạng (HOG),900,98.15,96.01,6.685
+2. Chỉ đặc trưng Màu sắc (HSV Histogram),168,83.07,66.71,1.247
+"3. Kết hợp Đa phương thức (HOG + HSV, chưa nén PCA)",1068,97.66,94.68,10.375
+4. Mô hình Đề xuất Đầy đủ (HOG + HSV + PCA + Full Train),1015,98.63,96.98,15.364

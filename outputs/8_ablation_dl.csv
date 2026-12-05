@@ -1,0 +1,4 @@
+﻿Cấu hình kiến trúc & Tiền xử lý (DL),Test Accuracy (%),Macro F1-Score (%),Ghi chú
+"1. Baseline LeNet-5 (+ CLAHE, No BN/Dropout)",99.51,99.07,Thiếu điều chuẩn nên độ chính xác chưa đạt ngưỡng tối ưu
+2. Enhanced LeNet-5 (Thiếu chuẩn hóa sáng CLAHE),97.22,91.84,Suy giảm mạnh dưới điều kiện ngược sáng / bóng râm
+3. Enhanced LeNet-5 Đầy đủ (CLAHE + BN + Dropout),99.76,99.45,Mô hình đề xuất chính thức (tối ưu độ chính xác)

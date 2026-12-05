@@ -1,6 +1,25 @@
-Plaintext
+# Môi trường ảo & Cache Python
 .venv/
+venv/
 __pycache__/
+*.pyc
+*.cache
+
+# Cấu hình IDE cá nhân
 .vscode/
 .vs/
-*.pkl
+
+# Dữ liệu ảnh & file nén nặng (Không đẩy lên GitHub)
+dataset/
+yolo_dataset/
+yolo_dataset_1class/
+dataset.zip
+
+# Các ma trận đặc trưng trung gian lớn
+outputs/features/
+*.npy
+
+# Trọng số gốc tải sẵn & các lần chạy val thử nghiệm
+yolov8n.pt
+yolov8s.pt
+runs/detect/val*/

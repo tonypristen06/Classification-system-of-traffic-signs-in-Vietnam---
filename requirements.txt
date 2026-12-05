@@ -1,0 +1,13 @@
+ultralytics
+torch
+torchvision
+opencv-python
+scikit-learn
+scikit-image
+numpy
+pandas
+matplotlib
+seaborn
+joblib
+tqdm
+gradio
